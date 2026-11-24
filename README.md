@@ -92,6 +92,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Development Tools](#development-tools)
 - [Media & Entertainment](#media--entertainment)
 - [Design & Creativity](#design--creativity)
+- [Lifestyle & Health](#lifestyle--health)
 - [Finance & Payments](#finance--payments)
 - [AI & Agents](#ai--agents)
 
@@ -215,6 +216,10 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Parallax](https://github.com/nickvasilescu/parallax) <img align="bottom" height="13" src="https://badgen.net/github/stars/nickvasilescu/parallax?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nickvasilescu/parallax?style=flat&label=" /> - An AI multimedia creation platform for generating images, videos, voice, and music.
 - [Penpot](https://github.com/penpot/penpot) <img align="bottom" height="13" src="https://badgen.net/github/stars/penpot/penpot?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/penpot/penpot?style=flat&label=" /> - The open-source design and prototyping platform for product teams.
 - [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaisurya-dev-art/rigby2d?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/jaisurya-dev-art/rigby2d?style=flat&label=" /> - A 2D skeletal animation editor for rigging and animating characters for games and film.
+
+## Lifestyle & Health
+
+- [openCalory](https://github.com/NathanP278/openCalory) <img align="bottom" height="13" src="https://badgen.net/github/stars/NathanP278/openCalory?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NathanP278/openCalory?style=flat&label=" /> - Track calories and nutrients offline, with optional sync and meal photo scanning.
 
 ## Finance & Payments
 

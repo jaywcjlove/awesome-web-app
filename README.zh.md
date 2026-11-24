@@ -91,6 +91,7 @@
 - [开发工具](#开发工具)
 - [媒体与娱乐](#媒体与娱乐)
 - [设计与创意](#设计与创意)
+- [生活与健康](#生活与健康)
 - [金融与支付](#金融与支付)
 - [AI 与智能体](#ai-与智能体)
 
@@ -214,6 +215,10 @@
 - [Parallax](https://github.com/nickvasilescu/parallax) <img align="bottom" height="13" src="https://badgen.net/github/stars/nickvasilescu/parallax?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/nickvasilescu/parallax?style=flat&label=" /> - 整合图片、视频、语音与音乐生成工具的 AI 多媒体创作平台。
 - [Penpot](https://github.com/penpot/penpot) <img align="bottom" height="13" src="https://badgen.net/github/stars/penpot/penpot?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/penpot/penpot?style=flat&label=" /> - 面向产品团队的开源设计与原型协作平台。
 - [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaisurya-dev-art/rigby2d?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/jaisurya-dev-art/rigby2d?style=flat&label=" /> - 面向游戏与影视的 2D 骨骼动画编辑器，支持角色绑定、动画制作与导出。
+
+## 生活与健康
+
+- [openCalory](https://github.com/NathanP278/openCalory) <img align="bottom" height="13" src="https://badgen.net/github/stars/NathanP278/openCalory?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NathanP278/openCalory?style=flat&label=" /> - 离线记录热量与营养素，支持可选同步和餐食照片识别。
 
 ## 金融与支付
 
