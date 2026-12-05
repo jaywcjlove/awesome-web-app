@@ -142,6 +142,7 @@
 
 ## 写作与出版
 
+- [HyScribe](https://github.com/hyscaler/HyScribe) <img align="bottom" height="13" src="https://badgen.net/github/stars/hyscaler/HyScribe?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hyscaler/HyScribe?style=flat&label=" /> - 兼容 WordPress 数据与结构的网站内容管理平台，可运行现有站点。
 - [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) <img align="bottom" height="13" src="https://badgen.net/github/stars/ayaka-notes/ayakaleaf-pro?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ayaka-notes/ayakaleaf-pro?style=flat&label=" /> - 自托管的 LaTeX 协作编辑器，用于编写和编译学术论文。
 
 ## 服务器与自托管

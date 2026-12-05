@@ -143,6 +143,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Writing & Publishing
 
+- [HyScribe](https://github.com/hyscaler/HyScribe) <img align="bottom" height="13" src="https://badgen.net/github/stars/hyscaler/HyScribe?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/hyscaler/HyScribe?style=flat&label=" /> - A WordPress-compatible platform for running existing sites and managing content.
 - [Ayakaleaf Pro](https://github.com/ayaka-notes/ayakaleaf-pro) <img align="bottom" height="13" src="https://badgen.net/github/stars/ayaka-notes/ayakaleaf-pro?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/ayaka-notes/ayakaleaf-pro?style=flat&label=" /> - A self-hosted collaborative LaTeX editor for writing and compiling academic papers.
 
 ## Server & Self-Hosting
