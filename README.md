@@ -229,6 +229,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Lifestyle & Health
 
 - [openCalory](https://github.com/NathanP278/openCalory) <img align="bottom" height="13" src="https://badgen.net/github/stars/NathanP278/openCalory?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/NathanP278/openCalory?style=flat&label=" /> - Track calories and nutrients offline, with optional sync and meal photo scanning.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) <img align="bottom" height="13" src="https://badgen.net/github/stars/healthvietnam/healthvietnam.com?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/healthvietnam/healthvietnam.com?style=flat&label=" /> - Multilingual health reference web app, 41 free browser-private WHO Asia-Pacific clinical calculators, 5 agent skills, and zero-auth remote MCP.
 
 ## Finance & Payments
 
