@@ -136,6 +136,7 @@
 
 ## 文档与知识库
 
+- [Glean](https://github.com/bearea/Glean) <img align="bottom" height="13" src="https://badgen.net/github/stars/bearea/Glean?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/bearea/Glean?style=flat&label=" /> - 自托管的语音笔记与录音管理工具，支持 AI 分析。
 - [PDF-Editor](https://github.com/JhuoW/PDF-Editor) <img align="bottom" height="13" src="https://badgen.net/github/stars/JhuoW/PDF-Editor?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/JhuoW/PDF-Editor?style=flat&label=" /> - 可在浏览器中本地查看、编辑、批注和整理 PDF 文件。
 - [Docmost](https://github.com/docmost/docmost) <img align="bottom" height="13" src="https://badgen.net/github/stars/docmost/docmost?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/docmost/docmost?style=flat&label=" /> - 开源协作式 Wiki 与文档软件，可替代 Confluence 和 Notion。
 - [Jevbox](https://github.com/extend-hq/jevbox) <img align="bottom" height="13" src="https://badgen.net/github/stars/extend-hq/jevbox?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/extend-hq/jevbox?style=flat&label=" /> - 支持权限管理、层级搜索与 AI 溯源问答的文档库。
